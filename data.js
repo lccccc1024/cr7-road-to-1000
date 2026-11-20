@@ -1,10 +1,10 @@
 const CR7_DATA = {
-  "total": 985,
+  "total": 986,
   "appearances": 1330,
   "assists": 291,
   "goalsPerGame": 0.73,
   "statsUpdatedAt": "2026-09-04",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-11-20",
   "etaNote": "2027 年初",
   "breakdown": [
     {
@@ -24,7 +24,7 @@ const CR7_DATA = {
     },
     {
       "team": "利雅得胜利",
-      "goals": 138,
+      "goals": 139,
       "years": "2023–至今"
     },
     {
@@ -39,6 +39,12 @@ const CR7_DATA = {
     }
   ],
   "recentGoals": [
+    {
+      "no": 986,
+      "date": "2026-11-20",
+      "match": "利雅得胜利 vs Al-Ahli",
+      "type": "进球"
+    },
     {
       "no": 985,
       "date": "2026-10-29",
@@ -85,12 +91,6 @@ const CR7_DATA = {
       "no": 978,
       "date": "2026-08-28",
       "match": "利雅得胜利 vs Al-Taawoun",
-      "type": "进球"
-    },
-    {
-      "no": 977,
-      "date": "2026-08-21",
-      "match": "利雅得胜利 vs Al-Riyadh",
       "type": "进球"
     }
   ]
