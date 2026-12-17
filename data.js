@@ -1,10 +1,10 @@
 const CR7_DATA = {
-  "total": 986,
+  "total": 991,
   "appearances": 1330,
   "assists": 291,
   "goalsPerGame": 0.73,
   "statsUpdatedAt": "2026-09-04",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-17",
   "etaNote": "2027 年初",
   "breakdown": [
     {
@@ -24,7 +24,7 @@ const CR7_DATA = {
     },
     {
       "team": "利雅得胜利",
-      "goals": 139,
+      "goals": 144,
       "years": "2023–至今"
     },
     {
@@ -39,6 +39,36 @@ const CR7_DATA = {
     }
   ],
   "recentGoals": [
+    {
+      "no": 991,
+      "date": "2026-12-16",
+      "match": "利雅得胜利 vs Al-Fayha",
+      "type": "进球"
+    },
+    {
+      "no": 990,
+      "date": "2026-12-16",
+      "match": "利雅得胜利 vs Al-Fayha",
+      "type": "头球"
+    },
+    {
+      "no": 989,
+      "date": "2026-12-12",
+      "match": "利雅得胜利 vs Al-Shabab",
+      "type": "进球"
+    },
+    {
+      "no": 988,
+      "date": "2026-12-04",
+      "match": "利雅得胜利 vs Al-Qadsiah",
+      "type": "头球"
+    },
+    {
+      "no": 987,
+      "date": "2026-11-24",
+      "match": "利雅得胜利 vs Al-Sadd",
+      "type": "点球"
+    },
     {
       "no": 986,
       "date": "2026-11-20",
@@ -61,36 +91,6 @@ const CR7_DATA = {
       "no": 983,
       "date": "2026-10-29",
       "match": "利雅得胜利 vs Al-Kholood",
-      "type": "进球"
-    },
-    {
-      "no": 982,
-      "date": "2026-10-23",
-      "match": "利雅得胜利 vs Al-Faisaly",
-      "type": "头球"
-    },
-    {
-      "no": 981,
-      "date": "2026-10-12",
-      "match": "利雅得胜利 vs Neftchi Fergana",
-      "type": "进球"
-    },
-    {
-      "no": 980,
-      "date": "2026-10-09",
-      "match": "利雅得胜利 vs Diriyah",
-      "type": "进球"
-    },
-    {
-      "no": 979,
-      "date": "2026-09-09",
-      "match": "利雅得胜利 vs Abha",
-      "type": "头球"
-    },
-    {
-      "no": 978,
-      "date": "2026-08-28",
-      "match": "利雅得胜利 vs Al-Taawoun",
       "type": "进球"
     }
   ]
